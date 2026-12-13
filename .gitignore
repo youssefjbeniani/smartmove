@@ -1,0 +1,12 @@
+.venv/
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+data/*
+!data/uci_har_features.zip
+runs/
+.DS_Store
+Thumbs.db

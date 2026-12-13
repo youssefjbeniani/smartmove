@@ -1,0 +1,2239 @@
+{
+  "seed": 42,
+  "folds": [
+    {
+      "train_subjects": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        16,
+        17,
+        21,
+        22,
+        23,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "validation_subjects": [
+        14,
+        15,
+        19,
+        25
+      ],
+      "train_rows": 5932,
+      "validation_rows": 1420
+    },
+    {
+      "train_subjects": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        11,
+        14,
+        15,
+        17,
+        19,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "validation_subjects": [
+        6,
+        16,
+        21,
+        22
+      ],
+      "train_rows": 5932,
+      "validation_rows": 1420
+    },
+    {
+      "train_subjects": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        14,
+        15,
+        16,
+        19,
+        21,
+        22,
+        23,
+        25,
+        27,
+        28,
+        29,
+        30
+      ],
+      "validation_subjects": [
+        3,
+        11,
+        17,
+        26
+      ],
+      "train_rows": 5935,
+      "validation_rows": 1417
+    },
+    {
+      "train_subjects": [
+        3,
+        5,
+        6,
+        8,
+        11,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "validation_subjects": [
+        1,
+        7,
+        23,
+        30
+      ],
+      "train_rows": 5942,
+      "validation_rows": 1410
+    },
+    {
+      "train_subjects": [
+        1,
+        3,
+        6,
+        7,
+        11,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21,
+        22,
+        23,
+        25,
+        26,
+        30
+      ],
+      "validation_subjects": [
+        5,
+        8,
+        27,
+        28,
+        29
+      ],
+      "train_rows": 5667,
+      "validation_rows": 1685
+    }
+  ],
+  "winner": "logistic",
+  "models": {
+    "knn": {
+      "name": "KNN",
+      "cv_f1": 0.8919917608643884,
+      "params": {
+        "model__n_neighbors": 15,
+        "scale": "passthrough"
+      },
+      "grid": [
+        {
+          "params": {
+            "model__n_neighbors": 3,
+            "scale": "StandardScaler"
+          },
+          "mean": 0.8520019829072641,
+          "std": 0.02520342288606646,
+          "folds": [
+            0.8093913099074025,
+            0.8489357844221804,
+            0.887353544614149,
+            0.852268074047282,
+            0.8620612015453067
+          ]
+        },
+        {
+          "params": {
+            "model__n_neighbors": 3,
+            "scale": "passthrough"
+          },
+          "mean": 0.8786929291831255,
+          "std": 0.029397931653002467,
+          "folds": [
+            0.832907996149578,
+            0.8563356947767522,
+            0.9120501858018399,
+            0.8980068846117701,
+            0.8941638845756871
+          ]
+        },
+        {
+          "params": {
+            "model__n_neighbors": 7,
+            "scale": "StandardScaler"
+          },
+          "mean": 0.8680404451852013,
+          "std": 0.027205395302204772,
+          "folds": [
+            0.8226653735450045,
+            0.8551597962261946,
+            0.8991986627426715,
+            0.8732859573718986,
+            0.8898924360402365
+          ]
+        },
+        {
+          "params": {
+            "model__n_neighbors": 7,
+            "scale": "passthrough"
+          },
+          "mean": 0.8865539219470081,
+          "std": 0.03353099887115004,
+          "folds": [
+            0.836973795387963,
+            0.8586982243874725,
+            0.9278471968519603,
+            0.9008019710739203,
+            0.9084484220337244
+          ]
+        },
+        {
+          "params": {
+            "model__n_neighbors": 15,
+            "scale": "StandardScaler"
+          },
+          "mean": 0.8704744555833408,
+          "std": 0.030868670805556032,
+          "folds": [
+            0.8243124865933619,
+            0.847559425692538,
+            0.9053883686214356,
+            0.8751905492649326,
+            0.8999214477444356
+          ]
+        },
+        {
+          "params": {
+            "model__n_neighbors": 15,
+            "scale": "passthrough"
+          },
+          "mean": 0.8919917608643884,
+          "std": 0.03308187011628088,
+          "folds": [
+            0.8423898624827396,
+            0.8634757206301308,
+            0.9243619857392681,
+            0.9220864093650296,
+            0.9076448261047735
+          ]
+        }
+      ],
+      "search_s": 7.833243399999901,
+      "accuracy": 0.9043094672548354,
+      "precision_macro": 0.9106278310352187,
+      "recall_macro": 0.8990879755858144,
+      "f1_macro": 0.9008973409064636,
+      "fit_s": 0.018422000000100525,
+      "inference_ms": 659.2184999999517,
+      "confusion": [
+        [
+          488,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          39,
+          427,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          51,
+          44,
+          325,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          389,
+          98,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          31,
+          501,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          535
+        ]
+      ],
+      "per_class": {
+        "Marcher": {
+          "precision": 0.8442906574394463,
+          "recall": 0.9838709677419355,
+          "f1-score": 0.9087523277467412,
+          "support": 496.0
+        },
+        "Monter un escalier": {
+          "precision": 0.8989473684210526,
+          "recall": 0.9065817409766455,
+          "f1-score": 0.9027484143763214,
+          "support": 471.0
+        },
+        "Descendre un escalier": {
+          "precision": 0.9615384615384616,
+          "recall": 0.7738095238095238,
+          "f1-score": 0.8575197889182058,
+          "support": 420.0
+        },
+        "Être assis": {
+          "precision": 0.9239904988123515,
+          "recall": 0.7922606924643585,
+          "f1-score": 0.8530701754385965,
+          "support": 491.0
+        },
+        "Être debout": {
+          "precision": 0.835,
+          "recall": 0.9417293233082706,
+          "f1-score": 0.8851590106007067,
+          "support": 532.0
+        },
+        "Être allongé": {
+          "precision": 1.0,
+          "recall": 0.9962756052141527,
+          "f1-score": 0.9981343283582089,
+          "support": 537.0
+        },
+        "accuracy": 0.9043094672548354,
+        "macro avg": {
+          "precision": 0.9106278310352187,
+          "recall": 0.8990879755858144,
+          "f1-score": 0.9008973409064636,
+          "support": 2947.0
+        },
+        "weighted avg": {
+          "precision": 0.909710846752392,
+          "recall": 0.9043094672548354,
+          "f1-score": 0.9032419929377545,
+          "support": 2947.0
+        }
+      }
+    },
+    "logistic": {
+      "name": "Régression logistique",
+      "cv_f1": 0.9338974801229151,
+      "params": {
+        "model__C": 0.1
+      },
+      "grid": [
+        {
+          "params": {
+            "model__C": 0.01
+          },
+          "mean": 0.928246472019738,
+          "std": 0.047836802288642594,
+          "folds": [
+            0.8517411221537738,
+            0.9049427341131185,
+            0.9816419628134149,
+            0.9750909108114888,
+            0.9278156302068941
+          ]
+        },
+        {
+          "params": {
+            "model__C": 0.1
+          },
+          "mean": 0.9338974801229151,
+          "std": 0.04270592751297484,
+          "folds": [
+            0.867612498591429,
+            0.9075209420683712,
+            0.9807460153400812,
+            0.9766201357473284,
+            0.9369878088673659
+          ]
+        },
+        {
+          "params": {
+            "model__C": 1.0
+          },
+          "mean": 0.9333467676241884,
+          "std": 0.042092940673492264,
+          "folds": [
+            0.8685097585560597,
+            0.9017448823816964,
+            0.9792637287501437,
+            0.970268806026824,
+            0.946946662406218
+          ]
+        },
+        {
+          "params": {
+            "model__C": 10.0
+          },
+          "mean": 0.9274416284634226,
+          "std": 0.0448798062855762,
+          "folds": [
+            0.8579657656859071,
+            0.8924643970407358,
+            0.9716975250761241,
+            0.9687260922391371,
+            0.9463543622752085
+          ]
+        }
+      ],
+      "search_s": 12.115665199999967,
+      "accuracy": 0.9497794367153037,
+      "precision_macro": 0.953064619160474,
+      "recall_macro": 0.9488244988290254,
+      "f1_macro": 0.950026075552274,
+      "fit_s": 1.3045898000000307,
+      "inference_ms": 16.525000000001455,
+      "confusion": [
+        [
+          493,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          446,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          19,
+          394,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          430,
+          58,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          19,
+          513,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          523
+        ]
+      ],
+      "per_class": {
+        "Marcher": {
+          "precision": 0.9408396946564885,
+          "recall": 0.9939516129032258,
+          "f1-score": 0.9666666666666667,
+          "support": 496.0
+        },
+        "Monter un escalier": {
+          "precision": 0.9529914529914529,
+          "recall": 0.9469214437367304,
+          "f1-score": 0.9499467518636848,
+          "support": 471.0
+        },
+        "Descendre un escalier": {
+          "precision": 0.9899497487437185,
+          "recall": 0.9380952380952381,
+          "f1-score": 0.9633251833740831,
+          "support": 420.0
+        },
+        "Être assis": {
+          "precision": 0.9576837416481069,
+          "recall": 0.8757637474541752,
+          "f1-score": 0.9148936170212766,
+          "support": 491.0
+        },
+        "Être debout": {
+          "precision": 0.8769230769230769,
+          "recall": 0.9642857142857143,
+          "f1-score": 0.918531781557744,
+          "support": 532.0
+        },
+        "Être allongé": {
+          "precision": 1.0,
+          "recall": 0.9739292364990689,
+          "f1-score": 0.9867924528301887,
+          "support": 537.0
+        },
+        "accuracy": 0.9497794367153037,
+        "macro avg": {
+          "precision": 0.953064619160474,
+          "recall": 0.9488244988290254,
+          "f1-score": 0.950026075552274,
+          "support": 2947.0
+        },
+        "weighted avg": {
+          "precision": 0.9518290300146766,
+          "recall": 0.9497794367153037,
+          "f1-score": 0.9498701678749761,
+          "support": 2947.0
+        }
+      }
+    },
+    "forest": {
+      "name": "Random Forest",
+      "cv_f1": 0.9165888492269468,
+      "params": {
+        "model__max_depth": 12,
+        "model__n_estimators": 160
+      },
+      "grid": [
+        {
+          "params": {
+            "model__max_depth": 12,
+            "model__n_estimators": 80
+          },
+          "mean": 0.9143342770347903,
+          "std": 0.044953888234773406,
+          "folds": [
+            0.855975161324552,
+            0.8722462848062763,
+            0.9675635935903927,
+            0.9600673089613259,
+            0.9158190364914054
+          ]
+        },
+        {
+          "params": {
+            "model__max_depth": 12,
+            "model__n_estimators": 160
+          },
+          "mean": 0.9165888492269468,
+          "std": 0.0474220589181375,
+          "folds": [
+            0.8509254484558841,
+            0.877215037882218,
+            0.9726162029659259,
+            0.9639217400358606,
+            0.918265816794846
+          ]
+        },
+        {
+          "params": {
+            "model__max_depth": null,
+            "model__n_estimators": 80
+          },
+          "mean": 0.9165484017056551,
+          "std": 0.04398079547418745,
+          "folds": [
+            0.8568431376526657,
+            0.8837081644642972,
+            0.971420279179738,
+            0.9609564690757711,
+            0.909813958155803
+          ]
+        },
+        {
+          "params": {
+            "model__max_depth": null,
+            "model__n_estimators": 160
+          },
+          "mean": 0.916462063558156,
+          "std": 0.044474567559601566,
+          "folds": [
+            0.8585960394839427,
+            0.8787529220653568,
+            0.973410114943554,
+            0.9595492633251789,
+            0.9120019779727473
+          ]
+        }
+      ],
+      "search_s": 76.82604399999991,
+      "accuracy": 0.9222938581608415,
+      "precision_macro": 0.9234829640105479,
+      "recall_macro": 0.9189186582222885,
+      "f1_macro": 0.9201772327188005,
+      "fit_s": 20.932539899999938,
+      "inference_ms": 49.15980000032505,
+      "confusion": [
+        [
+          480,
+          5,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          36,
+          429,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          21,
+          46,
+          353,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          427,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          40,
+          492,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          537
+        ]
+      ],
+      "per_class": {
+        "Marcher": {
+          "precision": 0.8938547486033519,
+          "recall": 0.967741935483871,
+          "f1-score": 0.9293320425943853,
+          "support": 496.0
+        },
+        "Monter un escalier": {
+          "precision": 0.89375,
+          "recall": 0.910828025477707,
+          "f1-score": 0.9022082018927445,
+          "support": 471.0
+        },
+        "Descendre un escalier": {
+          "precision": 0.9540540540540541,
+          "recall": 0.8404761904761905,
+          "f1-score": 0.8936708860759494,
+          "support": 420.0
+        },
+        "Être assis": {
+          "precision": 0.9143468950749465,
+          "recall": 0.869653767820774,
+          "f1-score": 0.8914405010438413,
+          "support": 491.0
+        },
+        "Être debout": {
+          "precision": 0.8848920863309353,
+          "recall": 0.924812030075188,
+          "f1-score": 0.9044117647058824,
+          "support": 532.0
+        },
+        "Être allongé": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 537.0
+        },
+        "accuracy": 0.9222938581608415,
+        "macro avg": {
+          "precision": 0.9234829640105479,
+          "recall": 0.9189186582222885,
+          "f1-score": 0.9201772327188005,
+          "support": 2947.0
+        },
+        "weighted avg": {
+          "precision": 0.9235554202306825,
+          "recall": 0.9222938581608415,
+          "f1-score": 0.9219799366156267,
+          "support": 2947.0
+        }
+      }
+    },
+    "svm_linear": {
+      "name": "SVM linéaire",
+      "cv_f1": 0.9310563057193753,
+      "params": {
+        "model__C": 0.1
+      },
+      "grid": [
+        {
+          "params": {
+            "model__C": 0.01
+          },
+          "mean": 0.9292276614448154,
+          "std": 0.04603853234478132,
+          "folds": [
+            0.8520527030435162,
+            0.9077927915094177,
+            0.9795250089971724,
+            0.9689632692558909,
+            0.9378045344180791
+          ]
+        },
+        {
+          "params": {
+            "model__C": 0.1
+          },
+          "mean": 0.9310563057193753,
+          "std": 0.04315842179010872,
+          "folds": [
+            0.858566961147048,
+            0.9132754361484355,
+            0.9799547840513391,
+            0.9674824247767497,
+            0.9360019224733039
+          ]
+        },
+        {
+          "params": {
+            "model__C": 1.0
+          },
+          "mean": 0.9280826113687223,
+          "std": 0.04310419721121305,
+          "folds": [
+            0.8546445981595278,
+            0.9107603244245356,
+            0.9766379160077295,
+            0.96238373112319,
+            0.9359864871286284
+          ]
+        }
+      ],
+      "search_s": 11.3885894,
+      "accuracy": 0.9616559212758737,
+      "precision_macro": 0.9634486508795409,
+      "recall_macro": 0.9606527384521666,
+      "f1_macro": 0.9615084576257861,
+      "fit_s": 1.3543362999998863,
+      "inference_ms": 373.73250000018743,
+      "confusion": [
+        [
+          495,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          453,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          15,
+          399,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          436,
+          53,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          18,
+          514,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          537
+        ]
+      ],
+      "per_class": {
+        "Marcher": {
+          "precision": 0.9574468085106383,
+          "recall": 0.9979838709677419,
+          "f1-score": 0.9772951628825272,
+          "support": 496.0
+        },
+        "Monter un escalier": {
+          "precision": 0.9638297872340426,
+          "recall": 0.9617834394904459,
+          "f1-score": 0.9628055260361318,
+          "support": 471.0
+        },
+        "Descendre un escalier": {
+          "precision": 0.9925373134328358,
+          "recall": 0.95,
+          "f1-score": 0.9708029197080292,
+          "support": 420.0
+        },
+        "Être assis": {
+          "precision": 0.960352422907489,
+          "recall": 0.8879837067209776,
+          "f1-score": 0.9227513227513228,
+          "support": 491.0
+        },
+        "Être debout": {
+          "precision": 0.9065255731922398,
+          "recall": 0.9661654135338346,
+          "f1-score": 0.935395814376706,
+          "support": 532.0
+        },
+        "Être allongé": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 537.0
+        },
+        "accuracy": 0.9616559212758737,
+        "macro avg": {
+          "precision": 0.9634486508795409,
+          "recall": 0.9606527384521666,
+          "f1-score": 0.9615084576257861,
+          "support": 2947.0
+        },
+        "weighted avg": {
+          "precision": 0.9625136623807772,
+          "recall": 0.9616559212758737,
+          "f1-score": 0.9615400415844692,
+          "support": 2947.0
+        }
+      }
+    },
+    "svm_rbf": {
+      "name": "SVM RBF",
+      "cv_f1": 0.931115855903504,
+      "params": {
+        "model__C": 10.0,
+        "model__gamma": 0.0005
+      },
+      "grid": [
+        {
+          "params": {
+            "model__C": 1.0,
+            "model__gamma": "scale"
+          },
+          "mean": 0.9218587051484979,
+          "std": 0.044489096040159035,
+          "folds": [
+            0.847805264687416,
+            0.9071045035581097,
+            0.9824737517779935,
+            0.9438037201894113,
+            0.9281062855295593
+          ]
+        },
+        {
+          "params": {
+            "model__C": 1.0,
+            "model__gamma": 0.0005
+          },
+          "mean": 0.9208557409814621,
+          "std": 0.0481836402993058,
+          "folds": [
+            0.8420797839788555,
+            0.8975599901362772,
+            0.9796111735962701,
+            0.9578374199896156,
+            0.9271903372062918
+          ]
+        },
+        {
+          "params": {
+            "model__C": 1.0,
+            "model__gamma": 0.005
+          },
+          "mean": 0.8902388280152183,
+          "std": 0.057418157729373524,
+          "folds": [
+            0.8016875938888974,
+            0.8624623642815349,
+            0.975721419939477,
+            0.8990135474957829,
+            0.9123092144703988
+          ]
+        },
+        {
+          "params": {
+            "model__C": 10.0,
+            "model__gamma": "scale"
+          },
+          "mean": 0.9228275874923739,
+          "std": 0.040928235281314944,
+          "folds": [
+            0.8554530540622484,
+            0.9111371968200171,
+            0.9808175645322862,
+            0.9409378773187806,
+            0.9257922447285368
+          ]
+        },
+        {
+          "params": {
+            "model__C": 10.0,
+            "model__gamma": 0.0005
+          },
+          "mean": 0.931115855903504,
+          "std": 0.04124940451442125,
+          "folds": [
+            0.8630306945070726,
+            0.9103548374231529,
+            0.978853386314204,
+            0.9642623494941541,
+            0.9390780117789356
+          ]
+        },
+        {
+          "params": {
+            "model__C": 10.0,
+            "model__gamma": 0.005
+          },
+          "mean": 0.8907020790805484,
+          "std": 0.05621826656584809,
+          "folds": [
+            0.8056189834548072,
+            0.8643922118094065,
+            0.9771948203638389,
+            0.8968228775882707,
+            0.9094815021864185
+          ]
+        },
+        {
+          "params": {
+            "model__C": 30.0,
+            "model__gamma": "scale"
+          },
+          "mean": 0.9204362182158858,
+          "std": 0.04121801045251376,
+          "folds": [
+            0.8528531499882224,
+            0.9105362777832976,
+            0.9801545111574227,
+            0.9365668490609024,
+            0.9220703030895842
+          ]
+        },
+        {
+          "params": {
+            "model__C": 30.0,
+            "model__gamma": 0.0005
+          },
+          "mean": 0.9301180254851662,
+          "std": 0.04058339855529147,
+          "folds": [
+            0.8633149696803105,
+            0.911700232210605,
+            0.9790097305307296,
+            0.962119064575346,
+            0.9344461304288401
+          ]
+        },
+        {
+          "params": {
+            "model__C": 30.0,
+            "model__gamma": 0.005
+          },
+          "mean": 0.8908109808154576,
+          "std": 0.05625443263386603,
+          "folds": [
+            0.8056189834548072,
+            0.8643922118094065,
+            0.9771948203638389,
+            0.8968361390089427,
+            0.9100127494402929
+          ]
+        }
+      ],
+      "search_s": 105.81558700000005,
+      "accuracy": 0.9548693586698337,
+      "precision_macro": 0.9565923235242918,
+      "recall_macro": 0.9535299867872918,
+      "f1_macro": 0.954494731346241,
+      "fit_s": 1.983406400000149,
+      "inference_ms": 1954.056799999762,
+      "confusion": [
+        [
+          489,
+          4,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          17,
+          453,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          23,
+          391,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          434,
+          56,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          22,
+          510,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          537
+        ]
+      ],
+      "per_class": {
+        "Marcher": {
+          "precision": 0.955078125,
+          "recall": 0.9858870967741935,
+          "f1-score": 0.9702380952380952,
+          "support": 496.0
+        },
+        "Monter un escalier": {
+          "precision": 0.9417879417879418,
+          "recall": 0.9617834394904459,
+          "f1-score": 0.9516806722689075,
+          "support": 471.0
+        },
+        "Descendre un escalier": {
+          "precision": 0.9898734177215189,
+          "recall": 0.930952380952381,
+          "f1-score": 0.9595092024539877,
+          "support": 420.0
+        },
+        "Être assis": {
+          "precision": 0.9517543859649122,
+          "recall": 0.8839103869653768,
+          "f1-score": 0.9165786694825766,
+          "support": 491.0
+        },
+        "Être debout": {
+          "precision": 0.901060070671378,
+          "recall": 0.9586466165413534,
+          "f1-score": 0.9289617486338798,
+          "support": 532.0
+        },
+        "Être allongé": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 537.0
+        },
+        "accuracy": 0.9548693586698337,
+        "macro avg": {
+          "precision": 0.9565923235242918,
+          "recall": 0.9535299867872918,
+          "f1-score": 0.954494731346241,
+          "support": 2947.0
+        },
+        "weighted avg": {
+          "precision": 0.955793371948118,
+          "recall": 0.9548693586698337,
+          "f1-score": 0.9547747994219865,
+          "support": 2947.0
+        }
+      }
+    }
+  },
+  "svm_choice": "svm_rbf",
+  "selection": {
+    "561": {
+      "cv_f1": 0.9338974801229151,
+      "cv_std": 0.04270592751297484,
+      "cv_folds": [
+        0.867612498591429,
+        0.9075209420683712,
+        0.9807460153400812,
+        0.9766201357473284,
+        0.9369878088673659
+      ],
+      "f1_macro": 0.950026075552274,
+      "fit_s": 1.3045898000000307,
+      "inference_ms": 16.525000000001455,
+      "families": {
+        "Accéléromètre": 343,
+        "Gyroscope": 211,
+        "Angles": 7
+      },
+      "columns": [
+        "f001__tBodyAcc-mean()-X",
+        "f002__tBodyAcc-mean()-Y",
+        "f003__tBodyAcc-mean()-Z",
+        "f004__tBodyAcc-std()-X",
+        "f005__tBodyAcc-std()-Y",
+        "f006__tBodyAcc-std()-Z",
+        "f007__tBodyAcc-mad()-X",
+        "f008__tBodyAcc-mad()-Y",
+        "f009__tBodyAcc-mad()-Z",
+        "f010__tBodyAcc-max()-X",
+        "f011__tBodyAcc-max()-Y",
+        "f012__tBodyAcc-max()-Z",
+        "f013__tBodyAcc-min()-X",
+        "f014__tBodyAcc-min()-Y",
+        "f015__tBodyAcc-min()-Z",
+        "f016__tBodyAcc-sma()",
+        "f017__tBodyAcc-energy()-X",
+        "f018__tBodyAcc-energy()-Y",
+        "f019__tBodyAcc-energy()-Z",
+        "f020__tBodyAcc-iqr()-X",
+        "f021__tBodyAcc-iqr()-Y",
+        "f022__tBodyAcc-iqr()-Z",
+        "f023__tBodyAcc-entropy()-X",
+        "f024__tBodyAcc-entropy()-Y",
+        "f025__tBodyAcc-entropy()-Z",
+        "f026__tBodyAcc-arCoeff()-X,1",
+        "f027__tBodyAcc-arCoeff()-X,2",
+        "f028__tBodyAcc-arCoeff()-X,3",
+        "f029__tBodyAcc-arCoeff()-X,4",
+        "f030__tBodyAcc-arCoeff()-Y,1",
+        "f031__tBodyAcc-arCoeff()-Y,2",
+        "f032__tBodyAcc-arCoeff()-Y,3",
+        "f033__tBodyAcc-arCoeff()-Y,4",
+        "f034__tBodyAcc-arCoeff()-Z,1",
+        "f035__tBodyAcc-arCoeff()-Z,2",
+        "f036__tBodyAcc-arCoeff()-Z,3",
+        "f037__tBodyAcc-arCoeff()-Z,4",
+        "f038__tBodyAcc-correlation()-X,Y",
+        "f039__tBodyAcc-correlation()-X,Z",
+        "f040__tBodyAcc-correlation()-Y,Z",
+        "f041__tGravityAcc-mean()-X",
+        "f042__tGravityAcc-mean()-Y",
+        "f043__tGravityAcc-mean()-Z",
+        "f044__tGravityAcc-std()-X",
+        "f045__tGravityAcc-std()-Y",
+        "f046__tGravityAcc-std()-Z",
+        "f047__tGravityAcc-mad()-X",
+        "f048__tGravityAcc-mad()-Y",
+        "f049__tGravityAcc-mad()-Z",
+        "f050__tGravityAcc-max()-X",
+        "f051__tGravityAcc-max()-Y",
+        "f052__tGravityAcc-max()-Z",
+        "f053__tGravityAcc-min()-X",
+        "f054__tGravityAcc-min()-Y",
+        "f055__tGravityAcc-min()-Z",
+        "f056__tGravityAcc-sma()",
+        "f057__tGravityAcc-energy()-X",
+        "f058__tGravityAcc-energy()-Y",
+        "f059__tGravityAcc-energy()-Z",
+        "f060__tGravityAcc-iqr()-X",
+        "f061__tGravityAcc-iqr()-Y",
+        "f062__tGravityAcc-iqr()-Z",
+        "f063__tGravityAcc-entropy()-X",
+        "f064__tGravityAcc-entropy()-Y",
+        "f065__tGravityAcc-entropy()-Z",
+        "f066__tGravityAcc-arCoeff()-X,1",
+        "f067__tGravityAcc-arCoeff()-X,2",
+        "f068__tGravityAcc-arCoeff()-X,3",
+        "f069__tGravityAcc-arCoeff()-X,4",
+        "f070__tGravityAcc-arCoeff()-Y,1",
+        "f071__tGravityAcc-arCoeff()-Y,2",
+        "f072__tGravityAcc-arCoeff()-Y,3",
+        "f073__tGravityAcc-arCoeff()-Y,4",
+        "f074__tGravityAcc-arCoeff()-Z,1",
+        "f075__tGravityAcc-arCoeff()-Z,2",
+        "f076__tGravityAcc-arCoeff()-Z,3",
+        "f077__tGravityAcc-arCoeff()-Z,4",
+        "f078__tGravityAcc-correlation()-X,Y",
+        "f079__tGravityAcc-correlation()-X,Z",
+        "f080__tGravityAcc-correlation()-Y,Z",
+        "f081__tBodyAccJerk-mean()-X",
+        "f082__tBodyAccJerk-mean()-Y",
+        "f083__tBodyAccJerk-mean()-Z",
+        "f084__tBodyAccJerk-std()-X",
+        "f085__tBodyAccJerk-std()-Y",
+        "f086__tBodyAccJerk-std()-Z",
+        "f087__tBodyAccJerk-mad()-X",
+        "f088__tBodyAccJerk-mad()-Y",
+        "f089__tBodyAccJerk-mad()-Z",
+        "f090__tBodyAccJerk-max()-X",
+        "f091__tBodyAccJerk-max()-Y",
+        "f092__tBodyAccJerk-max()-Z",
+        "f093__tBodyAccJerk-min()-X",
+        "f094__tBodyAccJerk-min()-Y",
+        "f095__tBodyAccJerk-min()-Z",
+        "f096__tBodyAccJerk-sma()",
+        "f097__tBodyAccJerk-energy()-X",
+        "f098__tBodyAccJerk-energy()-Y",
+        "f099__tBodyAccJerk-energy()-Z",
+        "f100__tBodyAccJerk-iqr()-X",
+        "f101__tBodyAccJerk-iqr()-Y",
+        "f102__tBodyAccJerk-iqr()-Z",
+        "f103__tBodyAccJerk-entropy()-X",
+        "f104__tBodyAccJerk-entropy()-Y",
+        "f105__tBodyAccJerk-entropy()-Z",
+        "f106__tBodyAccJerk-arCoeff()-X,1",
+        "f107__tBodyAccJerk-arCoeff()-X,2",
+        "f108__tBodyAccJerk-arCoeff()-X,3",
+        "f109__tBodyAccJerk-arCoeff()-X,4",
+        "f110__tBodyAccJerk-arCoeff()-Y,1",
+        "f111__tBodyAccJerk-arCoeff()-Y,2",
+        "f112__tBodyAccJerk-arCoeff()-Y,3",
+        "f113__tBodyAccJerk-arCoeff()-Y,4",
+        "f114__tBodyAccJerk-arCoeff()-Z,1",
+        "f115__tBodyAccJerk-arCoeff()-Z,2",
+        "f116__tBodyAccJerk-arCoeff()-Z,3",
+        "f117__tBodyAccJerk-arCoeff()-Z,4",
+        "f118__tBodyAccJerk-correlation()-X,Y",
+        "f119__tBodyAccJerk-correlation()-X,Z",
+        "f120__tBodyAccJerk-correlation()-Y,Z",
+        "f121__tBodyGyro-mean()-X",
+        "f122__tBodyGyro-mean()-Y",
+        "f123__tBodyGyro-mean()-Z",
+        "f124__tBodyGyro-std()-X",
+        "f125__tBodyGyro-std()-Y",
+        "f126__tBodyGyro-std()-Z",
+        "f127__tBodyGyro-mad()-X",
+        "f128__tBodyGyro-mad()-Y",
+        "f129__tBodyGyro-mad()-Z",
+        "f130__tBodyGyro-max()-X",
+        "f131__tBodyGyro-max()-Y",
+        "f132__tBodyGyro-max()-Z",
+        "f133__tBodyGyro-min()-X",
+        "f134__tBodyGyro-min()-Y",
+        "f135__tBodyGyro-min()-Z",
+        "f136__tBodyGyro-sma()",
+        "f137__tBodyGyro-energy()-X",
+        "f138__tBodyGyro-energy()-Y",
+        "f139__tBodyGyro-energy()-Z",
+        "f140__tBodyGyro-iqr()-X",
+        "f141__tBodyGyro-iqr()-Y",
+        "f142__tBodyGyro-iqr()-Z",
+        "f143__tBodyGyro-entropy()-X",
+        "f144__tBodyGyro-entropy()-Y",
+        "f145__tBodyGyro-entropy()-Z",
+        "f146__tBodyGyro-arCoeff()-X,1",
+        "f147__tBodyGyro-arCoeff()-X,2",
+        "f148__tBodyGyro-arCoeff()-X,3",
+        "f149__tBodyGyro-arCoeff()-X,4",
+        "f150__tBodyGyro-arCoeff()-Y,1",
+        "f151__tBodyGyro-arCoeff()-Y,2",
+        "f152__tBodyGyro-arCoeff()-Y,3",
+        "f153__tBodyGyro-arCoeff()-Y,4",
+        "f154__tBodyGyro-arCoeff()-Z,1",
+        "f155__tBodyGyro-arCoeff()-Z,2",
+        "f156__tBodyGyro-arCoeff()-Z,3",
+        "f157__tBodyGyro-arCoeff()-Z,4",
+        "f158__tBodyGyro-correlation()-X,Y",
+        "f159__tBodyGyro-correlation()-X,Z",
+        "f160__tBodyGyro-correlation()-Y,Z",
+        "f161__tBodyGyroJerk-mean()-X",
+        "f162__tBodyGyroJerk-mean()-Y",
+        "f163__tBodyGyroJerk-mean()-Z",
+        "f164__tBodyGyroJerk-std()-X",
+        "f165__tBodyGyroJerk-std()-Y",
+        "f166__tBodyGyroJerk-std()-Z",
+        "f167__tBodyGyroJerk-mad()-X",
+        "f168__tBodyGyroJerk-mad()-Y",
+        "f169__tBodyGyroJerk-mad()-Z",
+        "f170__tBodyGyroJerk-max()-X",
+        "f171__tBodyGyroJerk-max()-Y",
+        "f172__tBodyGyroJerk-max()-Z",
+        "f173__tBodyGyroJerk-min()-X",
+        "f174__tBodyGyroJerk-min()-Y",
+        "f175__tBodyGyroJerk-min()-Z",
+        "f176__tBodyGyroJerk-sma()",
+        "f177__tBodyGyroJerk-energy()-X",
+        "f178__tBodyGyroJerk-energy()-Y",
+        "f179__tBodyGyroJerk-energy()-Z",
+        "f180__tBodyGyroJerk-iqr()-X",
+        "f181__tBodyGyroJerk-iqr()-Y",
+        "f182__tBodyGyroJerk-iqr()-Z",
+        "f183__tBodyGyroJerk-entropy()-X",
+        "f184__tBodyGyroJerk-entropy()-Y",
+        "f185__tBodyGyroJerk-entropy()-Z",
+        "f186__tBodyGyroJerk-arCoeff()-X,1",
+        "f187__tBodyGyroJerk-arCoeff()-X,2",
+        "f188__tBodyGyroJerk-arCoeff()-X,3",
+        "f189__tBodyGyroJerk-arCoeff()-X,4",
+        "f190__tBodyGyroJerk-arCoeff()-Y,1",
+        "f191__tBodyGyroJerk-arCoeff()-Y,2",
+        "f192__tBodyGyroJerk-arCoeff()-Y,3",
+        "f193__tBodyGyroJerk-arCoeff()-Y,4",
+        "f194__tBodyGyroJerk-arCoeff()-Z,1",
+        "f195__tBodyGyroJerk-arCoeff()-Z,2",
+        "f196__tBodyGyroJerk-arCoeff()-Z,3",
+        "f197__tBodyGyroJerk-arCoeff()-Z,4",
+        "f198__tBodyGyroJerk-correlation()-X,Y",
+        "f199__tBodyGyroJerk-correlation()-X,Z",
+        "f200__tBodyGyroJerk-correlation()-Y,Z",
+        "f201__tBodyAccMag-mean()",
+        "f202__tBodyAccMag-std()",
+        "f203__tBodyAccMag-mad()",
+        "f204__tBodyAccMag-max()",
+        "f205__tBodyAccMag-min()",
+        "f206__tBodyAccMag-sma()",
+        "f207__tBodyAccMag-energy()",
+        "f208__tBodyAccMag-iqr()",
+        "f209__tBodyAccMag-entropy()",
+        "f210__tBodyAccMag-arCoeff()1",
+        "f211__tBodyAccMag-arCoeff()2",
+        "f212__tBodyAccMag-arCoeff()3",
+        "f213__tBodyAccMag-arCoeff()4",
+        "f214__tGravityAccMag-mean()",
+        "f215__tGravityAccMag-std()",
+        "f216__tGravityAccMag-mad()",
+        "f217__tGravityAccMag-max()",
+        "f218__tGravityAccMag-min()",
+        "f219__tGravityAccMag-sma()",
+        "f220__tGravityAccMag-energy()",
+        "f221__tGravityAccMag-iqr()",
+        "f222__tGravityAccMag-entropy()",
+        "f223__tGravityAccMag-arCoeff()1",
+        "f224__tGravityAccMag-arCoeff()2",
+        "f225__tGravityAccMag-arCoeff()3",
+        "f226__tGravityAccMag-arCoeff()4",
+        "f227__tBodyAccJerkMag-mean()",
+        "f228__tBodyAccJerkMag-std()",
+        "f229__tBodyAccJerkMag-mad()",
+        "f230__tBodyAccJerkMag-max()",
+        "f231__tBodyAccJerkMag-min()",
+        "f232__tBodyAccJerkMag-sma()",
+        "f233__tBodyAccJerkMag-energy()",
+        "f234__tBodyAccJerkMag-iqr()",
+        "f235__tBodyAccJerkMag-entropy()",
+        "f236__tBodyAccJerkMag-arCoeff()1",
+        "f237__tBodyAccJerkMag-arCoeff()2",
+        "f238__tBodyAccJerkMag-arCoeff()3",
+        "f239__tBodyAccJerkMag-arCoeff()4",
+        "f240__tBodyGyroMag-mean()",
+        "f241__tBodyGyroMag-std()",
+        "f242__tBodyGyroMag-mad()",
+        "f243__tBodyGyroMag-max()",
+        "f244__tBodyGyroMag-min()",
+        "f245__tBodyGyroMag-sma()",
+        "f246__tBodyGyroMag-energy()",
+        "f247__tBodyGyroMag-iqr()",
+        "f248__tBodyGyroMag-entropy()",
+        "f249__tBodyGyroMag-arCoeff()1",
+        "f250__tBodyGyroMag-arCoeff()2",
+        "f251__tBodyGyroMag-arCoeff()3",
+        "f252__tBodyGyroMag-arCoeff()4",
+        "f253__tBodyGyroJerkMag-mean()",
+        "f254__tBodyGyroJerkMag-std()",
+        "f255__tBodyGyroJerkMag-mad()",
+        "f256__tBodyGyroJerkMag-max()",
+        "f257__tBodyGyroJerkMag-min()",
+        "f258__tBodyGyroJerkMag-sma()",
+        "f259__tBodyGyroJerkMag-energy()",
+        "f260__tBodyGyroJerkMag-iqr()",
+        "f261__tBodyGyroJerkMag-entropy()",
+        "f262__tBodyGyroJerkMag-arCoeff()1",
+        "f263__tBodyGyroJerkMag-arCoeff()2",
+        "f264__tBodyGyroJerkMag-arCoeff()3",
+        "f265__tBodyGyroJerkMag-arCoeff()4",
+        "f266__fBodyAcc-mean()-X",
+        "f267__fBodyAcc-mean()-Y",
+        "f268__fBodyAcc-mean()-Z",
+        "f269__fBodyAcc-std()-X",
+        "f270__fBodyAcc-std()-Y",
+        "f271__fBodyAcc-std()-Z",
+        "f272__fBodyAcc-mad()-X",
+        "f273__fBodyAcc-mad()-Y",
+        "f274__fBodyAcc-mad()-Z",
+        "f275__fBodyAcc-max()-X",
+        "f276__fBodyAcc-max()-Y",
+        "f277__fBodyAcc-max()-Z",
+        "f278__fBodyAcc-min()-X",
+        "f279__fBodyAcc-min()-Y",
+        "f280__fBodyAcc-min()-Z",
+        "f281__fBodyAcc-sma()",
+        "f282__fBodyAcc-energy()-X",
+        "f283__fBodyAcc-energy()-Y",
+        "f284__fBodyAcc-energy()-Z",
+        "f285__fBodyAcc-iqr()-X",
+        "f286__fBodyAcc-iqr()-Y",
+        "f287__fBodyAcc-iqr()-Z",
+        "f288__fBodyAcc-entropy()-X",
+        "f289__fBodyAcc-entropy()-Y",
+        "f290__fBodyAcc-entropy()-Z",
+        "f291__fBodyAcc-maxInds-X",
+        "f292__fBodyAcc-maxInds-Y",
+        "f293__fBodyAcc-maxInds-Z",
+        "f294__fBodyAcc-meanFreq()-X",
+        "f295__fBodyAcc-meanFreq()-Y",
+        "f296__fBodyAcc-meanFreq()-Z",
+        "f297__fBodyAcc-skewness()-X",
+        "f298__fBodyAcc-kurtosis()-X",
+        "f299__fBodyAcc-skewness()-Y",
+        "f300__fBodyAcc-kurtosis()-Y",
+        "f301__fBodyAcc-skewness()-Z",
+        "f302__fBodyAcc-kurtosis()-Z",
+        "f303__fBodyAcc-bandsEnergy()-1,8",
+        "f304__fBodyAcc-bandsEnergy()-9,16",
+        "f305__fBodyAcc-bandsEnergy()-17,24",
+        "f306__fBodyAcc-bandsEnergy()-25,32",
+        "f307__fBodyAcc-bandsEnergy()-33,40",
+        "f308__fBodyAcc-bandsEnergy()-41,48",
+        "f309__fBodyAcc-bandsEnergy()-49,56",
+        "f310__fBodyAcc-bandsEnergy()-57,64",
+        "f311__fBodyAcc-bandsEnergy()-1,16",
+        "f312__fBodyAcc-bandsEnergy()-17,32",
+        "f313__fBodyAcc-bandsEnergy()-33,48",
+        "f314__fBodyAcc-bandsEnergy()-49,64",
+        "f315__fBodyAcc-bandsEnergy()-1,24",
+        "f316__fBodyAcc-bandsEnergy()-25,48",
+        "f317__fBodyAcc-bandsEnergy()-1,8",
+        "f318__fBodyAcc-bandsEnergy()-9,16",
+        "f319__fBodyAcc-bandsEnergy()-17,24",
+        "f320__fBodyAcc-bandsEnergy()-25,32",
+        "f321__fBodyAcc-bandsEnergy()-33,40",
+        "f322__fBodyAcc-bandsEnergy()-41,48",
+        "f323__fBodyAcc-bandsEnergy()-49,56",
+        "f324__fBodyAcc-bandsEnergy()-57,64",
+        "f325__fBodyAcc-bandsEnergy()-1,16",
+        "f326__fBodyAcc-bandsEnergy()-17,32",
+        "f327__fBodyAcc-bandsEnergy()-33,48",
+        "f328__fBodyAcc-bandsEnergy()-49,64",
+        "f329__fBodyAcc-bandsEnergy()-1,24",
+        "f330__fBodyAcc-bandsEnergy()-25,48",
+        "f331__fBodyAcc-bandsEnergy()-1,8",
+        "f332__fBodyAcc-bandsEnergy()-9,16",
+        "f333__fBodyAcc-bandsEnergy()-17,24",
+        "f334__fBodyAcc-bandsEnergy()-25,32",
+        "f335__fBodyAcc-bandsEnergy()-33,40",
+        "f336__fBodyAcc-bandsEnergy()-41,48",
+        "f337__fBodyAcc-bandsEnergy()-49,56",
+        "f338__fBodyAcc-bandsEnergy()-57,64",
+        "f339__fBodyAcc-bandsEnergy()-1,16",
+        "f340__fBodyAcc-bandsEnergy()-17,32",
+        "f341__fBodyAcc-bandsEnergy()-33,48",
+        "f342__fBodyAcc-bandsEnergy()-49,64",
+        "f343__fBodyAcc-bandsEnergy()-1,24",
+        "f344__fBodyAcc-bandsEnergy()-25,48",
+        "f345__fBodyAccJerk-mean()-X",
+        "f346__fBodyAccJerk-mean()-Y",
+        "f347__fBodyAccJerk-mean()-Z",
+        "f348__fBodyAccJerk-std()-X",
+        "f349__fBodyAccJerk-std()-Y",
+        "f350__fBodyAccJerk-std()-Z",
+        "f351__fBodyAccJerk-mad()-X",
+        "f352__fBodyAccJerk-mad()-Y",
+        "f353__fBodyAccJerk-mad()-Z",
+        "f354__fBodyAccJerk-max()-X",
+        "f355__fBodyAccJerk-max()-Y",
+        "f356__fBodyAccJerk-max()-Z",
+        "f357__fBodyAccJerk-min()-X",
+        "f358__fBodyAccJerk-min()-Y",
+        "f359__fBodyAccJerk-min()-Z",
+        "f360__fBodyAccJerk-sma()",
+        "f361__fBodyAccJerk-energy()-X",
+        "f362__fBodyAccJerk-energy()-Y",
+        "f363__fBodyAccJerk-energy()-Z",
+        "f364__fBodyAccJerk-iqr()-X",
+        "f365__fBodyAccJerk-iqr()-Y",
+        "f366__fBodyAccJerk-iqr()-Z",
+        "f367__fBodyAccJerk-entropy()-X",
+        "f368__fBodyAccJerk-entropy()-Y",
+        "f369__fBodyAccJerk-entropy()-Z",
+        "f370__fBodyAccJerk-maxInds-X",
+        "f371__fBodyAccJerk-maxInds-Y",
+        "f372__fBodyAccJerk-maxInds-Z",
+        "f373__fBodyAccJerk-meanFreq()-X",
+        "f374__fBodyAccJerk-meanFreq()-Y",
+        "f375__fBodyAccJerk-meanFreq()-Z",
+        "f376__fBodyAccJerk-skewness()-X",
+        "f377__fBodyAccJerk-kurtosis()-X",
+        "f378__fBodyAccJerk-skewness()-Y",
+        "f379__fBodyAccJerk-kurtosis()-Y",
+        "f380__fBodyAccJerk-skewness()-Z",
+        "f381__fBodyAccJerk-kurtosis()-Z",
+        "f382__fBodyAccJerk-bandsEnergy()-1,8",
+        "f383__fBodyAccJerk-bandsEnergy()-9,16",
+        "f384__fBodyAccJerk-bandsEnergy()-17,24",
+        "f385__fBodyAccJerk-bandsEnergy()-25,32",
+        "f386__fBodyAccJerk-bandsEnergy()-33,40",
+        "f387__fBodyAccJerk-bandsEnergy()-41,48",
+        "f388__fBodyAccJerk-bandsEnergy()-49,56",
+        "f389__fBodyAccJerk-bandsEnergy()-57,64",
+        "f390__fBodyAccJerk-bandsEnergy()-1,16",
+        "f391__fBodyAccJerk-bandsEnergy()-17,32",
+        "f392__fBodyAccJerk-bandsEnergy()-33,48",
+        "f393__fBodyAccJerk-bandsEnergy()-49,64",
+        "f394__fBodyAccJerk-bandsEnergy()-1,24",
+        "f395__fBodyAccJerk-bandsEnergy()-25,48",
+        "f396__fBodyAccJerk-bandsEnergy()-1,8",
+        "f397__fBodyAccJerk-bandsEnergy()-9,16",
+        "f398__fBodyAccJerk-bandsEnergy()-17,24",
+        "f399__fBodyAccJerk-bandsEnergy()-25,32",
+        "f400__fBodyAccJerk-bandsEnergy()-33,40",
+        "f401__fBodyAccJerk-bandsEnergy()-41,48",
+        "f402__fBodyAccJerk-bandsEnergy()-49,56",
+        "f403__fBodyAccJerk-bandsEnergy()-57,64",
+        "f404__fBodyAccJerk-bandsEnergy()-1,16",
+        "f405__fBodyAccJerk-bandsEnergy()-17,32",
+        "f406__fBodyAccJerk-bandsEnergy()-33,48",
+        "f407__fBodyAccJerk-bandsEnergy()-49,64",
+        "f408__fBodyAccJerk-bandsEnergy()-1,24",
+        "f409__fBodyAccJerk-bandsEnergy()-25,48",
+        "f410__fBodyAccJerk-bandsEnergy()-1,8",
+        "f411__fBodyAccJerk-bandsEnergy()-9,16",
+        "f412__fBodyAccJerk-bandsEnergy()-17,24",
+        "f413__fBodyAccJerk-bandsEnergy()-25,32",
+        "f414__fBodyAccJerk-bandsEnergy()-33,40",
+        "f415__fBodyAccJerk-bandsEnergy()-41,48",
+        "f416__fBodyAccJerk-bandsEnergy()-49,56",
+        "f417__fBodyAccJerk-bandsEnergy()-57,64",
+        "f418__fBodyAccJerk-bandsEnergy()-1,16",
+        "f419__fBodyAccJerk-bandsEnergy()-17,32",
+        "f420__fBodyAccJerk-bandsEnergy()-33,48",
+        "f421__fBodyAccJerk-bandsEnergy()-49,64",
+        "f422__fBodyAccJerk-bandsEnergy()-1,24",
+        "f423__fBodyAccJerk-bandsEnergy()-25,48",
+        "f424__fBodyGyro-mean()-X",
+        "f425__fBodyGyro-mean()-Y",
+        "f426__fBodyGyro-mean()-Z",
+        "f427__fBodyGyro-std()-X",
+        "f428__fBodyGyro-std()-Y",
+        "f429__fBodyGyro-std()-Z",
+        "f430__fBodyGyro-mad()-X",
+        "f431__fBodyGyro-mad()-Y",
+        "f432__fBodyGyro-mad()-Z",
+        "f433__fBodyGyro-max()-X",
+        "f434__fBodyGyro-max()-Y",
+        "f435__fBodyGyro-max()-Z",
+        "f436__fBodyGyro-min()-X",
+        "f437__fBodyGyro-min()-Y",
+        "f438__fBodyGyro-min()-Z",
+        "f439__fBodyGyro-sma()",
+        "f440__fBodyGyro-energy()-X",
+        "f441__fBodyGyro-energy()-Y",
+        "f442__fBodyGyro-energy()-Z",
+        "f443__fBodyGyro-iqr()-X",
+        "f444__fBodyGyro-iqr()-Y",
+        "f445__fBodyGyro-iqr()-Z",
+        "f446__fBodyGyro-entropy()-X",
+        "f447__fBodyGyro-entropy()-Y",
+        "f448__fBodyGyro-entropy()-Z",
+        "f449__fBodyGyro-maxInds-X",
+        "f450__fBodyGyro-maxInds-Y",
+        "f451__fBodyGyro-maxInds-Z",
+        "f452__fBodyGyro-meanFreq()-X",
+        "f453__fBodyGyro-meanFreq()-Y",
+        "f454__fBodyGyro-meanFreq()-Z",
+        "f455__fBodyGyro-skewness()-X",
+        "f456__fBodyGyro-kurtosis()-X",
+        "f457__fBodyGyro-skewness()-Y",
+        "f458__fBodyGyro-kurtosis()-Y",
+        "f459__fBodyGyro-skewness()-Z",
+        "f460__fBodyGyro-kurtosis()-Z",
+        "f461__fBodyGyro-bandsEnergy()-1,8",
+        "f462__fBodyGyro-bandsEnergy()-9,16",
+        "f463__fBodyGyro-bandsEnergy()-17,24",
+        "f464__fBodyGyro-bandsEnergy()-25,32",
+        "f465__fBodyGyro-bandsEnergy()-33,40",
+        "f466__fBodyGyro-bandsEnergy()-41,48",
+        "f467__fBodyGyro-bandsEnergy()-49,56",
+        "f468__fBodyGyro-bandsEnergy()-57,64",
+        "f469__fBodyGyro-bandsEnergy()-1,16",
+        "f470__fBodyGyro-bandsEnergy()-17,32",
+        "f471__fBodyGyro-bandsEnergy()-33,48",
+        "f472__fBodyGyro-bandsEnergy()-49,64",
+        "f473__fBodyGyro-bandsEnergy()-1,24",
+        "f474__fBodyGyro-bandsEnergy()-25,48",
+        "f475__fBodyGyro-bandsEnergy()-1,8",
+        "f476__fBodyGyro-bandsEnergy()-9,16",
+        "f477__fBodyGyro-bandsEnergy()-17,24",
+        "f478__fBodyGyro-bandsEnergy()-25,32",
+        "f479__fBodyGyro-bandsEnergy()-33,40",
+        "f480__fBodyGyro-bandsEnergy()-41,48",
+        "f481__fBodyGyro-bandsEnergy()-49,56",
+        "f482__fBodyGyro-bandsEnergy()-57,64",
+        "f483__fBodyGyro-bandsEnergy()-1,16",
+        "f484__fBodyGyro-bandsEnergy()-17,32",
+        "f485__fBodyGyro-bandsEnergy()-33,48",
+        "f486__fBodyGyro-bandsEnergy()-49,64",
+        "f487__fBodyGyro-bandsEnergy()-1,24",
+        "f488__fBodyGyro-bandsEnergy()-25,48",
+        "f489__fBodyGyro-bandsEnergy()-1,8",
+        "f490__fBodyGyro-bandsEnergy()-9,16",
+        "f491__fBodyGyro-bandsEnergy()-17,24",
+        "f492__fBodyGyro-bandsEnergy()-25,32",
+        "f493__fBodyGyro-bandsEnergy()-33,40",
+        "f494__fBodyGyro-bandsEnergy()-41,48",
+        "f495__fBodyGyro-bandsEnergy()-49,56",
+        "f496__fBodyGyro-bandsEnergy()-57,64",
+        "f497__fBodyGyro-bandsEnergy()-1,16",
+        "f498__fBodyGyro-bandsEnergy()-17,32",
+        "f499__fBodyGyro-bandsEnergy()-33,48",
+        "f500__fBodyGyro-bandsEnergy()-49,64",
+        "f501__fBodyGyro-bandsEnergy()-1,24",
+        "f502__fBodyGyro-bandsEnergy()-25,48",
+        "f503__fBodyAccMag-mean()",
+        "f504__fBodyAccMag-std()",
+        "f505__fBodyAccMag-mad()",
+        "f506__fBodyAccMag-max()",
+        "f507__fBodyAccMag-min()",
+        "f508__fBodyAccMag-sma()",
+        "f509__fBodyAccMag-energy()",
+        "f510__fBodyAccMag-iqr()",
+        "f511__fBodyAccMag-entropy()",
+        "f512__fBodyAccMag-maxInds",
+        "f513__fBodyAccMag-meanFreq()",
+        "f514__fBodyAccMag-skewness()",
+        "f515__fBodyAccMag-kurtosis()",
+        "f516__fBodyBodyAccJerkMag-mean()",
+        "f517__fBodyBodyAccJerkMag-std()",
+        "f518__fBodyBodyAccJerkMag-mad()",
+        "f519__fBodyBodyAccJerkMag-max()",
+        "f520__fBodyBodyAccJerkMag-min()",
+        "f521__fBodyBodyAccJerkMag-sma()",
+        "f522__fBodyBodyAccJerkMag-energy()",
+        "f523__fBodyBodyAccJerkMag-iqr()",
+        "f524__fBodyBodyAccJerkMag-entropy()",
+        "f525__fBodyBodyAccJerkMag-maxInds",
+        "f526__fBodyBodyAccJerkMag-meanFreq()",
+        "f527__fBodyBodyAccJerkMag-skewness()",
+        "f528__fBodyBodyAccJerkMag-kurtosis()",
+        "f529__fBodyBodyGyroMag-mean()",
+        "f530__fBodyBodyGyroMag-std()",
+        "f531__fBodyBodyGyroMag-mad()",
+        "f532__fBodyBodyGyroMag-max()",
+        "f533__fBodyBodyGyroMag-min()",
+        "f534__fBodyBodyGyroMag-sma()",
+        "f535__fBodyBodyGyroMag-energy()",
+        "f536__fBodyBodyGyroMag-iqr()",
+        "f537__fBodyBodyGyroMag-entropy()",
+        "f538__fBodyBodyGyroMag-maxInds",
+        "f539__fBodyBodyGyroMag-meanFreq()",
+        "f540__fBodyBodyGyroMag-skewness()",
+        "f541__fBodyBodyGyroMag-kurtosis()",
+        "f542__fBodyBodyGyroJerkMag-mean()",
+        "f543__fBodyBodyGyroJerkMag-std()",
+        "f544__fBodyBodyGyroJerkMag-mad()",
+        "f545__fBodyBodyGyroJerkMag-max()",
+        "f546__fBodyBodyGyroJerkMag-min()",
+        "f547__fBodyBodyGyroJerkMag-sma()",
+        "f548__fBodyBodyGyroJerkMag-energy()",
+        "f549__fBodyBodyGyroJerkMag-iqr()",
+        "f550__fBodyBodyGyroJerkMag-entropy()",
+        "f551__fBodyBodyGyroJerkMag-maxInds",
+        "f552__fBodyBodyGyroJerkMag-meanFreq()",
+        "f553__fBodyBodyGyroJerkMag-skewness()",
+        "f554__fBodyBodyGyroJerkMag-kurtosis()",
+        "f555__angle(tBodyAccMean,gravity)",
+        "f556__angle(tBodyAccJerkMean),gravityMean)",
+        "f557__angle(tBodyGyroMean,gravityMean)",
+        "f558__angle(tBodyGyroJerkMean,gravityMean)",
+        "f559__angle(X,gravityMean)",
+        "f560__angle(Y,gravityMean)",
+        "f561__angle(Z,gravityMean)"
+      ]
+    },
+    "100": {
+      "cv_f1": 0.9022494934530968,
+      "cv_std": 0.032396428620133234,
+      "cv_folds": [
+        0.8481750456162017,
+        0.8883570549453735,
+        0.938701069247999,
+        0.9303617511636255,
+        0.9056525462922838
+      ],
+      "f1_macro": 0.9168431518259488,
+      "fit_s": 0.7065526999999747,
+      "inference_ms": 7.265400000051159,
+      "families": {
+        "Accéléromètre": 84,
+        "Gyroscope": 15,
+        "Angles": 1
+      },
+      "columns": [
+        "f004__tBodyAcc-std()-X",
+        "f005__tBodyAcc-std()-Y",
+        "f007__tBodyAcc-mad()-X",
+        "f008__tBodyAcc-mad()-Y",
+        "f010__tBodyAcc-max()-X",
+        "f013__tBodyAcc-min()-X",
+        "f014__tBodyAcc-min()-Y",
+        "f016__tBodyAcc-sma()",
+        "f020__tBodyAcc-iqr()-X",
+        "f021__tBodyAcc-iqr()-Y",
+        "f041__tGravityAcc-mean()-X",
+        "f050__tGravityAcc-max()-X",
+        "f053__tGravityAcc-min()-X",
+        "f057__tGravityAcc-energy()-X",
+        "f084__tBodyAccJerk-std()-X",
+        "f085__tBodyAccJerk-std()-Y",
+        "f087__tBodyAccJerk-mad()-X",
+        "f088__tBodyAccJerk-mad()-Y",
+        "f090__tBodyAccJerk-max()-X",
+        "f093__tBodyAccJerk-min()-X",
+        "f096__tBodyAccJerk-sma()",
+        "f100__tBodyAccJerk-iqr()-X",
+        "f101__tBodyAccJerk-iqr()-Y",
+        "f103__tBodyAccJerk-entropy()-X",
+        "f104__tBodyAccJerk-entropy()-Y",
+        "f105__tBodyAccJerk-entropy()-Z",
+        "f136__tBodyGyro-sma()",
+        "f183__tBodyGyroJerk-entropy()-X",
+        "f184__tBodyGyroJerk-entropy()-Y",
+        "f185__tBodyGyroJerk-entropy()-Z",
+        "f201__tBodyAccMag-mean()",
+        "f202__tBodyAccMag-std()",
+        "f203__tBodyAccMag-mad()",
+        "f204__tBodyAccMag-max()",
+        "f206__tBodyAccMag-sma()",
+        "f209__tBodyAccMag-entropy()",
+        "f214__tGravityAccMag-mean()",
+        "f215__tGravityAccMag-std()",
+        "f216__tGravityAccMag-mad()",
+        "f217__tGravityAccMag-max()",
+        "f219__tGravityAccMag-sma()",
+        "f222__tGravityAccMag-entropy()",
+        "f227__tBodyAccJerkMag-mean()",
+        "f228__tBodyAccJerkMag-std()",
+        "f229__tBodyAccJerkMag-mad()",
+        "f230__tBodyAccJerkMag-max()",
+        "f232__tBodyAccJerkMag-sma()",
+        "f234__tBodyAccJerkMag-iqr()",
+        "f235__tBodyAccJerkMag-entropy()",
+        "f240__tBodyGyroMag-mean()",
+        "f245__tBodyGyroMag-sma()",
+        "f261__tBodyGyroJerkMag-entropy()",
+        "f266__fBodyAcc-mean()-X",
+        "f267__fBodyAcc-mean()-Y",
+        "f269__fBodyAcc-std()-X",
+        "f270__fBodyAcc-std()-Y",
+        "f272__fBodyAcc-mad()-X",
+        "f273__fBodyAcc-mad()-Y",
+        "f275__fBodyAcc-max()-X",
+        "f281__fBodyAcc-sma()",
+        "f285__fBodyAcc-iqr()-X",
+        "f286__fBodyAcc-iqr()-Y",
+        "f288__fBodyAcc-entropy()-X",
+        "f289__fBodyAcc-entropy()-Y",
+        "f290__fBodyAcc-entropy()-Z",
+        "f345__fBodyAccJerk-mean()-X",
+        "f346__fBodyAccJerk-mean()-Y",
+        "f348__fBodyAccJerk-std()-X",
+        "f349__fBodyAccJerk-std()-Y",
+        "f351__fBodyAccJerk-mad()-X",
+        "f352__fBodyAccJerk-mad()-Y",
+        "f354__fBodyAccJerk-max()-X",
+        "f360__fBodyAccJerk-sma()",
+        "f364__fBodyAccJerk-iqr()-X",
+        "f365__fBodyAccJerk-iqr()-Y",
+        "f367__fBodyAccJerk-entropy()-X",
+        "f368__fBodyAccJerk-entropy()-Y",
+        "f369__fBodyAccJerk-entropy()-Z",
+        "f426__fBodyGyro-mean()-Z",
+        "f432__fBodyGyro-mad()-Z",
+        "f439__fBodyGyro-sma()",
+        "f446__fBodyGyro-entropy()-X",
+        "f447__fBodyGyro-entropy()-Y",
+        "f448__fBodyGyro-entropy()-Z",
+        "f503__fBodyAccMag-mean()",
+        "f504__fBodyAccMag-std()",
+        "f505__fBodyAccMag-mad()",
+        "f508__fBodyAccMag-sma()",
+        "f510__fBodyAccMag-iqr()",
+        "f511__fBodyAccMag-entropy()",
+        "f516__fBodyBodyAccJerkMag-mean()",
+        "f517__fBodyBodyAccJerkMag-std()",
+        "f518__fBodyBodyAccJerkMag-mad()",
+        "f519__fBodyBodyAccJerkMag-max()",
+        "f521__fBodyBodyAccJerkMag-sma()",
+        "f523__fBodyBodyAccJerkMag-iqr()",
+        "f524__fBodyBodyAccJerkMag-entropy()",
+        "f537__fBodyBodyGyroMag-entropy()",
+        "f550__fBodyBodyGyroJerkMag-entropy()",
+        "f559__angle(X,gravityMean)"
+      ]
+    },
+    "50": {
+      "cv_f1": 0.8481383571113541,
+      "cv_std": 0.04391843332243274,
+      "cv_folds": [
+        0.7687921551208562,
+        0.8423796684730576,
+        0.8850951196358631,
+        0.8920900247171049,
+        0.8523348176098889
+      ],
+      "f1_macro": 0.8609596816416104,
+      "fit_s": 0.4051564999999755,
+      "inference_ms": 5.869900000107009,
+      "families": {
+        "Accéléromètre": 47,
+        "Gyroscope": 2,
+        "Angles": 1
+      },
+      "columns": [
+        "f004__tBodyAcc-std()-X",
+        "f005__tBodyAcc-std()-Y",
+        "f007__tBodyAcc-mad()-X",
+        "f010__tBodyAcc-max()-X",
+        "f016__tBodyAcc-sma()",
+        "f041__tGravityAcc-mean()-X",
+        "f050__tGravityAcc-max()-X",
+        "f053__tGravityAcc-min()-X",
+        "f057__tGravityAcc-energy()-X",
+        "f084__tBodyAccJerk-std()-X",
+        "f087__tBodyAccJerk-mad()-X",
+        "f096__tBodyAccJerk-sma()",
+        "f103__tBodyAccJerk-entropy()-X",
+        "f104__tBodyAccJerk-entropy()-Y",
+        "f105__tBodyAccJerk-entropy()-Z",
+        "f185__tBodyGyroJerk-entropy()-Z",
+        "f201__tBodyAccMag-mean()",
+        "f204__tBodyAccMag-max()",
+        "f206__tBodyAccMag-sma()",
+        "f214__tGravityAccMag-mean()",
+        "f217__tGravityAccMag-max()",
+        "f219__tGravityAccMag-sma()",
+        "f227__tBodyAccJerkMag-mean()",
+        "f228__tBodyAccJerkMag-std()",
+        "f229__tBodyAccJerkMag-mad()",
+        "f232__tBodyAccJerkMag-sma()",
+        "f234__tBodyAccJerkMag-iqr()",
+        "f235__tBodyAccJerkMag-entropy()",
+        "f266__fBodyAcc-mean()-X",
+        "f267__fBodyAcc-mean()-Y",
+        "f269__fBodyAcc-std()-X",
+        "f272__fBodyAcc-mad()-X",
+        "f273__fBodyAcc-mad()-Y",
+        "f281__fBodyAcc-sma()",
+        "f288__fBodyAcc-entropy()-X",
+        "f289__fBodyAcc-entropy()-Y",
+        "f290__fBodyAcc-entropy()-Z",
+        "f345__fBodyAccJerk-mean()-X",
+        "f351__fBodyAccJerk-mad()-X",
+        "f360__fBodyAccJerk-sma()",
+        "f367__fBodyAccJerk-entropy()-X",
+        "f368__fBodyAccJerk-entropy()-Y",
+        "f369__fBodyAccJerk-entropy()-Z",
+        "f503__fBodyAccMag-mean()",
+        "f505__fBodyAccMag-mad()",
+        "f508__fBodyAccMag-sma()",
+        "f511__fBodyAccMag-entropy()",
+        "f524__fBodyBodyAccJerkMag-entropy()",
+        "f550__fBodyBodyGyroJerkMag-entropy()",
+        "f559__angle(X,gravityMean)"
+      ]
+    },
+    "20": {
+      "cv_f1": 0.8231377756156439,
+      "cv_std": 0.056908526245528446,
+      "cv_folds": [
+        0.71480536329297,
+        0.820378109760175,
+        0.8653210787939419,
+        0.86975221613528,
+        0.8454321100958526
+      ],
+      "f1_macro": 0.8106431315667887,
+      "fit_s": 0.22729030000027706,
+      "inference_ms": 4.888299999947776,
+      "families": {
+        "Accéléromètre": 19,
+        "Gyroscope": 0,
+        "Angles": 1
+      },
+      "columns": [
+        "f004__tBodyAcc-std()-X",
+        "f010__tBodyAcc-max()-X",
+        "f016__tBodyAcc-sma()",
+        "f041__tGravityAcc-mean()-X",
+        "f050__tGravityAcc-max()-X",
+        "f053__tGravityAcc-min()-X",
+        "f057__tGravityAcc-energy()-X",
+        "f103__tBodyAccJerk-entropy()-X",
+        "f104__tBodyAccJerk-entropy()-Y",
+        "f105__tBodyAccJerk-entropy()-Z",
+        "f235__tBodyAccJerkMag-entropy()",
+        "f269__fBodyAcc-std()-X",
+        "f272__fBodyAcc-mad()-X",
+        "f281__fBodyAcc-sma()",
+        "f288__fBodyAcc-entropy()-X",
+        "f367__fBodyAccJerk-entropy()-X",
+        "f368__fBodyAccJerk-entropy()-Y",
+        "f369__fBodyAccJerk-entropy()-Z",
+        "f524__fBodyBodyAccJerkMag-entropy()",
+        "f559__angle(X,gravityMean)"
+      ]
+    }
+  },
+  "inspection": {
+    "baseline_f1": 0.9515211479019338,
+    "n_rows": 900,
+    "repeats": 5,
+    "features": [
+      {
+        "variable": "f288__fBodyAcc-entropy()-X",
+        "mean_drop": 0.003927129472434165,
+        "sd_drop": 0.001013599950988563
+      },
+      {
+        "variable": "f041__tGravityAcc-mean()-X",
+        "mean_drop": 0.0033781685566284026,
+        "sd_drop": 0.0014236397396033447
+      },
+      {
+        "variable": "f053__tGravityAcc-min()-X",
+        "mean_drop": 0.0033781685566284026,
+        "sd_drop": 0.0014236397396033447
+      },
+      {
+        "variable": "f050__tGravityAcc-max()-X",
+        "mean_drop": 0.0033781685566284026,
+        "sd_drop": 0.0014236397396033447
+      },
+      {
+        "variable": "f010__tBodyAcc-max()-X",
+        "mean_drop": 0.003303167981942767,
+        "sd_drop": 0.0011000076769402982
+      },
+      {
+        "variable": "f367__fBodyAccJerk-entropy()-X",
+        "mean_drop": 0.0032654974047952477,
+        "sd_drop": 0.001361061991629968
+      },
+      {
+        "variable": "f004__tBodyAcc-std()-X",
+        "mean_drop": 0.003084861825494034,
+        "sd_drop": 0.0009212349593918724
+      },
+      {
+        "variable": "f524__fBodyBodyAccJerkMag-entropy()",
+        "mean_drop": 0.003045061199960464,
+        "sd_drop": 0.0016565099470658656
+      },
+      {
+        "variable": "f057__tGravityAcc-energy()-X",
+        "mean_drop": 0.0027416435062002976,
+        "sd_drop": 0.0012251723203762072
+      },
+      {
+        "variable": "f272__fBodyAcc-mad()-X",
+        "mean_drop": 0.0026473893269129078,
+        "sd_drop": 0.0009837787328806392
+      },
+      {
+        "variable": "f104__tBodyAccJerk-entropy()-Y",
+        "mean_drop": 0.002605715505279349,
+        "sd_drop": 0.0010011843077726353
+      },
+      {
+        "variable": "f368__fBodyAccJerk-entropy()-Y",
+        "mean_drop": 0.0017220108894002051,
+        "sd_drop": 0.0012658140799700459
+      },
+      {
+        "variable": "f235__tBodyAccJerkMag-entropy()",
+        "mean_drop": 0.0013207149599906876,
+        "sd_drop": 0.0009206824040270868
+      },
+      {
+        "variable": "f103__tBodyAccJerk-entropy()-X",
+        "mean_drop": 0.0013106700236036994,
+        "sd_drop": 0.0014309240757048793
+      },
+      {
+        "variable": "f369__fBodyAccJerk-entropy()-Z",
+        "mean_drop": 0.0011019532703806067,
+        "sd_drop": 0.001102456626350523
+      },
+      {
+        "variable": "f105__tBodyAccJerk-entropy()-Z",
+        "mean_drop": -0.0006415729341369136,
+        "sd_drop": 0.0009878243168458902
+      }
+    ],
+    "families": [
+      {
+        "family": "Accéléromètre",
+        "n_features": 343,
+        "mean_drop": 0.7096142729783657,
+        "sd_drop": 0.008961319813735099
+      },
+      {
+        "family": "Gyroscope",
+        "n_features": 211,
+        "mean_drop": 0.18200784690876315,
+        "sd_drop": 0.006969134331801039
+      },
+      {
+        "family": "Angles",
+        "n_features": 7,
+        "mean_drop": 0.006601023167477326,
+        "sd_drop": 0.003354182519201071
+      }
+    ],
+    "examples": [
+      {
+        "row": 43,
+        "subject": 2,
+        "actual": 4,
+        "predicted": 5,
+        "pair_count": 58,
+        "values": {
+          "f201__tBodyAccMag-mean()": -0.99053425,
+          "f560__angle(Y,gravityMean)": 0.16448246
+        }
+      },
+      {
+        "row": 603,
+        "subject": 4,
+        "actual": 2,
+        "predicted": 1,
+        "pair_count": 24,
+        "values": {
+          "f201__tBodyAccMag-mean()": -0.13405825,
+          "f560__angle(Y,gravityMean)": 0.24303898
+        }
+      },
+      {
+        "row": 314,
+        "subject": 4,
+        "actual": 5,
+        "predicted": 4,
+        "pair_count": 19,
+        "values": {
+          "f201__tBodyAccMag-mean()": -0.97568033,
+          "f560__angle(Y,gravityMean)": 0.12139361
+        }
+      },
+      {
+        "row": 2018,
+        "subject": 18,
+        "actual": 3,
+        "predicted": 2,
+        "pair_count": 19,
+        "values": {
+          "f201__tBodyAccMag-mean()": -0.33667131,
+          "f560__angle(Y,gravityMean)": 0.22142419
+        }
+      },
+      {
+        "row": 1108,
+        "subject": 10,
+        "actual": 6,
+        "predicted": 5,
+        "pair_count": 14,
+        "values": {
+          "f201__tBodyAccMag-mean()": -0.96093655,
+          "f560__angle(Y,gravityMean)": 0.90310844
+        }
+      },
+      {
+        "row": 1331,
+        "subject": 12,
+        "actual": 3,
+        "predicted": 1,
+        "pair_count": 7,
+        "values": {
+          "f201__tBodyAccMag-mean()": -0.19964182,
+          "f560__angle(Y,gravityMean)": 0.19847017
+        }
+      }
+    ]
+  },
+  "forest_importance": [
+    {
+      "variable": "f041__tGravityAcc-mean()-X",
+      "importance": 0.037408353918872275
+    },
+    {
+      "variable": "f053__tGravityAcc-min()-X",
+      "importance": 0.030543278588852706
+    },
+    {
+      "variable": "f559__angle(X,gravityMean)",
+      "importance": 0.028993325794258396
+    },
+    {
+      "variable": "f057__tGravityAcc-energy()-X",
+      "importance": 0.0289836030144623
+    },
+    {
+      "variable": "f042__tGravityAcc-mean()-Y",
+      "importance": 0.02890423311132207
+    },
+    {
+      "variable": "f054__tGravityAcc-min()-Y",
+      "importance": 0.023416603857435516
+    },
+    {
+      "variable": "f050__tGravityAcc-max()-X",
+      "importance": 0.0232061110350587
+    },
+    {
+      "variable": "f560__angle(Y,gravityMean)",
+      "importance": 0.02304766944687627
+    },
+    {
+      "variable": "f051__tGravityAcc-max()-Y",
+      "importance": 0.01877604836783168
+    },
+    {
+      "variable": "f058__tGravityAcc-energy()-Y",
+      "importance": 0.01735620850570368
+    },
+    {
+      "variable": "f561__angle(Z,gravityMean)",
+      "importance": 0.012350390215598257
+    },
+    {
+      "variable": "f272__fBodyAcc-mad()-X",
+      "importance": 0.011452490006867823
+    }
+  ],
+  "train_subjects": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "test_subjects": [
+    2,
+    4,
+    9,
+    10,
+    12,
+    13,
+    18,
+    20,
+    24
+  ],
+  "train_counts": {
+    "1": 1226,
+    "2": 1073,
+    "3": 986,
+    "4": 1286,
+    "5": 1374,
+    "6": 1407
+  },
+  "test_counts": {
+    "1": 496,
+    "2": 471,
+    "3": 420,
+    "4": 491,
+    "5": 532,
+    "6": 537
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.10.6",
+    "seaborn": "0.13.2",
+    "streamlit": "1.58.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "ipykernel": "6.30.1"
+  },
+  "machine": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.16",
+    "cpu": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+    "logical_cpu": 12,
+    "cv_jobs": 4,
+    "benchmark_threads": 1
+  }
+}
